@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch src/local.js",
-    "start": "node src/local.js"
+    "start": "node src/local.js",
+    "deploy": "wrangler deploy --config wrangler.jsonc"
   },
   "dependencies": {
     "cors": "^2.8.5",
