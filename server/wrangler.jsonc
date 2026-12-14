@@ -1,11 +1,11 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "flixstar-api",
-  "main": "./src/worker.js",
+  "main": "server/src/worker.js",
   "compatibility_date": "2026-12-14",
   "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
   "assets": {
-    "directory": "./public",
+    "directory": "server/public",
     "binding": "ASSETS",
     "run_worker_first": true
   },
